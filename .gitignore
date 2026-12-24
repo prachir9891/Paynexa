@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production build
+dist/
+dist-ssr/
+
+# Local & editor files
+*.local
+.DS_Store
+.env
+.env.*
+.vscode/
+.idea/

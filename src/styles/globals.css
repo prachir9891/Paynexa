@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --paynexa-purple: #4d06a6;
+    --paynexa-purple-light: #6e27d9;
+    --paynexa-coral: #f15a29;
+    --paynexa-coral-light: #ff7d52;
+    --paynexa-ink: #140e29;
+    --paynexa-surface: #faf8ff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+    background-color: #faf8ff;
+    color: #140e29;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(at 10% 0%, rgba(77, 6, 166, 0.06) 0px, transparent 50%),
+      radial-gradient(at 92% 8%, rgba(241, 90, 41, 0.07) 0px, transparent 45%);
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .perspective-1400 {
+    perspective: 1400px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+
+  .bg-grid-light {
+    background-size: 36px 36px;
+    background-image:
+      linear-gradient(to right, rgba(77, 6, 166, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(77, 6, 166, 0.045) 1px, transparent 1px);
+  }
+
+  .text-gradient-paynexa {
+    background: linear-gradient(125deg, #4d06a6 0%, #6e27d9 45%, #f15a29 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-paynexa-primary {
+    background: linear-gradient(135deg, #4d06a6 0%, #6e27d9 100%);
+    color: #ffffff;
+    box-shadow: 0 14px 32px -10px rgba(77, 6, 166, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  }
+  .btn-paynexa-primary:hover {
+    transform: translateY(-2px) translateZ(8px);
+    box-shadow: 0 20px 40px -10px rgba(77, 6, 166, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+
+  .btn-paynexa-coral {
+    background: linear-gradient(135deg, #f15a29 0%, #ff7648 100%);
+    color: #ffffff;
+    box-shadow: 0 14px 32px -10px rgba(241, 90, 41, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  }
+  .btn-paynexa-coral:hover {
+    transform: translateY(-2px) translateZ(8px);
+    box-shadow: 0 20px 40px -10px rgba(241, 90, 41, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  }
+
+  .surface-3d-glass {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(77, 6, 166, 0.1);
+    box-shadow:
+      0 22px 55px -18px rgba(77, 6, 166, 0.12),
+      0 6px 18px -6px rgba(241, 90, 41, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}
